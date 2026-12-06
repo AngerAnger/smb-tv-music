@@ -1,0 +1,34 @@
+# Gradle / 构建产物
+.gradle/
+build/
+app/build/
+.kotlin/
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# Android 安装包
+*.apk
+*.aab
+
+# 崩溃与运行日志
+*.log
+hs_err_pid*.log
+
+# 设计预览图（仅本地查看，不入库）
+ui_*.png
+assets_preview*.png
+assets_v2_preview.png
+banner_v2.png
+danceparty_*.png
+final_*.png
+font_compare.png
+icon_v2.png
+wuquparty_*.png
+
+# 操作系统
+.DS_Store
+Thumbs.db
